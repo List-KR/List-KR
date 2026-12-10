@@ -192,8 +192,8 @@ importers:
         specifier: ^4.0.0-beta.5
         version: 4.0.0-beta.5(@types/node@26.6.6)(typescript@7.0.2)
       '@adguard/agtree':
-        specifier: ^4.2.1
-        version: 4.4.0
+        specifier: ^5.0.0
+        version: 5.0.0
       '@types/node':
         specifier: ^26.0.0
         version: 26.6.6
@@ -211,16 +211,20 @@ packages:
     engines: {node: '>=20'}
     hasBin: true
 
-  '@adguard/agtree@4.3.0':
-    resolution: {integrity: sha512-b55w0xZANTQV93JpbS5JyQDTZVFzS7IMVlYqTcYyFl4zawtmO2fIopJRlNCqlJdfkMsE29qrrv2KFN9+BB9S6g==}
-    engines: {node: '>=22'}
-
   '@adguard/agtree@4.4.0':
     resolution: {integrity: sha512-AohAFfgkPlbvFKif0x3UQJDOM5CmnBgL6lDX/OTDuWqDWnDM0oa4i54lINq4omO9dsXOtySkc1fogyVTQYCS8w==}
     engines: {node: '>=22'}
 
+  '@adguard/agtree@5.0.0':
+    resolution: {integrity: sha512-NvUaWKCrzV4frQP+Y12y4kgQKXuTGS5KF8K7Dv8menJAR6hdwrEuujDOUBoW0tSNDRlhOyOejLJExCUGdp08jQ==}
+    engines: {node: ^22.23.5 || ^24.22.1 || >=26.12.1}
+
   '@adguard/css-tokenizer@1.2.0':
     resolution: {integrity: sha512-cUj5j/AU5z/T4//5M6KnIJBpykAY4QbDsoiQ2DaWX/r2XkepMkTb8DhIbUHJD/QLGEyLeQLpi+nlxAgf4NTRRQ==}
+
+  '@adguard/css-tokenizer@2.0.0':
+    resolution: {integrity: sha512-iT8U3sHK3BiI6azwfizkoCvoNG7aUJv87KgaNxGpbOdCyu4M2eZi7tIPmGKe9LHtGiZk/a7x7cBJGzpFbUss5w==}
+    engines: {node: ^22.23.5 || ^24.22.1 || >=26.12.1}
 
   '@adguard/ecss-tree@2.0.3':
     resolution: {integrity: sha512-hw7ylftc1khCRA20O/V6gGQoq+UZSZP6GydMDbn/KRTxJ4Iv9mC0BX3HZ+e1HK0E7iFjNbphNXsATy9vIXJtyA==}
@@ -990,15 +994,8 @@ packages:
   tiny-inflate@1.0.3:
     resolution: {integrity: sha512-pkY1fj1cKHb2seWDy0B16HeWyczlJA9/WW3u3c4z/NiWDsO3DOU5D7nhTLE9CF0yXv/QZFY7sEJmj24dK+Rrqw==}
 
-  tldts-core@5.7.112:
-    resolution: {integrity: sha512-mutrEUgG2sp0e/MIAnv9TbSLR0IPbvmAImpzqul5O/HJ2XM1/I1sajchQ/fbj0fPdA31IiuWde8EUhfwyldY1Q==}
-
   tldts-core@7.5.4:
     resolution: {integrity: sha512-9+4zWtKEDZ3V3FoZ1B97rv+5z5oqp7yeXGVze3CxgQ+CJro9do9DCPD00wxstYZDXDMXsurkBerFfiB6GYtPbA==}
-
-  tldts@5.7.112:
-    resolution: {integrity: sha512-6VSJ/C0uBtc2PQlLsp4IT8MIk2UUh6qVeXB1HZtK+0HiXlAPzNcfF3p2WM9RqCO/2X1PIa4danlBLPoC2/Tc7A==}
-    hasBin: true
 
   tldts@7.0.32:
     resolution: {integrity: sha512-5eDV0tK2NhLAAqBeXDAQ36+EwuStd1HbsSOnGsp+JbExITnExcALLL5M1kTH8gjDYN5QvwmUWimE3GoMZ2A7xQ==}
@@ -1092,18 +1089,6 @@ snapshots:
       - '@types/node'
       - typescript
 
-  '@adguard/agtree@4.3.0':
-    dependencies:
-      '@adguard/css-tokenizer': 1.2.0
-      camelcase-keys: 7.0.2
-      clone-deep: 4.0.1
-      glob-to-regexp: 0.4.1
-      is-ip: 3.1.0
-      json5: 2.2.3
-      sprintf-js: 1.1.3
-      tldts: 5.7.112
-      zod: 3.24.4
-
   '@adguard/agtree@4.4.0':
     dependencies:
       '@adguard/css-tokenizer': 1.2.0
@@ -1116,7 +1101,21 @@ snapshots:
       tldts: 7.0.32
       zod: 3.24.4
 
+  '@adguard/agtree@5.0.0':
+    dependencies:
+      '@adguard/css-tokenizer': 2.0.0
+      camelcase-keys: 7.0.2
+      clone-deep: 4.0.1
+      glob-to-regexp: 0.4.1
+      is-ip: 3.1.0
+      json5: 2.2.3
+      sprintf-js: 1.1.3
+      tldts: 7.0.32
+      zod: 3.24.4
+
   '@adguard/css-tokenizer@1.2.0': {}
+
+  '@adguard/css-tokenizer@2.0.0': {}
 
   '@adguard/ecss-tree@2.0.3':
     dependencies:
@@ -1669,13 +1668,7 @@ snapshots:
 
   tiny-inflate@1.0.3: {}
 
-  tldts-core@5.7.112: {}
-
   tldts-core@7.5.4: {}
-
-  tldts@5.7.112:
-    dependencies:
-      tldts-core: 5.7.112
 
   tldts@7.0.32:
     dependencies:
