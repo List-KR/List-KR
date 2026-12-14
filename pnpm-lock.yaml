@@ -182,7 +182,7 @@ settings:
   excludeLinksFromLockfile: false
 
 overrides:
-  '@adguard/aglint>@adguard/agtree': 4.4.0
+  '@adguard/aglint>@adguard/agtree': 5.0.1
 
 importers:
 
@@ -210,10 +210,6 @@ packages:
     resolution: {integrity: sha512-8ceBChpdFC8Vsg+Ud6nnHd3tw19Q40VyJmWuWGuu9/bT4IBTbj9gNc0/gJyKbk3v20vCtheHeGSifVzvt9BObA==}
     engines: {node: '>=20'}
     hasBin: true
-
-  '@adguard/agtree@4.4.0':
-    resolution: {integrity: sha512-AohAFfgkPlbvFKif0x3UQJDOM5CmnBgL6lDX/OTDuWqDWnDM0oa4i54lINq4omO9dsXOtySkc1fogyVTQYCS8w==}
-    engines: {node: '>=22'}
 
   '@adguard/agtree@5.0.1':
     resolution: {integrity: sha512-GxkOUX8JSZD6OZYqAgQYM1Kt1Czq0i1s/1zPDiRV6nz8GOgOpppZM8qrRSZQqktM2YX15+CDZhaAzqw3BrK0GQ==}
@@ -1057,7 +1053,7 @@ snapshots:
 
   '@adguard/aglint@4.0.0-beta.5(@types/node@26.6.12)(typescript@7.0.2)':
     dependencies:
-      '@adguard/agtree': 4.4.0
+      '@adguard/agtree': 5.0.1
       '@adguard/ecss-tree': 2.0.3
       '@inquirer/checkbox': 4.3.2(@types/node@26.6.12)
       '@inquirer/confirm': 6.4.2(@types/node@26.6.12)
@@ -1088,18 +1084,6 @@ snapshots:
     transitivePeerDependencies:
       - '@types/node'
       - typescript
-
-  '@adguard/agtree@4.4.0':
-    dependencies:
-      '@adguard/css-tokenizer': 1.3.0
-      camelcase-keys: 7.0.2
-      clone-deep: 4.0.1
-      glob-to-regexp: 0.4.1
-      is-ip: 3.1.0
-      json5: 2.2.3
-      sprintf-js: 1.1.3
-      tldts: 7.0.32
-      zod: 3.24.4
 
   '@adguard/agtree@5.0.1':
     dependencies:
