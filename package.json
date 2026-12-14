@@ -1,6 +1,6 @@
 {
     "name": "@list-kr/filterslists",
-    "version": "2026.20801.49609787",
+    "version": "0.0.0",
     "description": "The adblock filters lists for uBO and AdGuard, designed for Korean-language websites",
     "type": "module",
     "scripts": {
