@@ -38,9 +38,7 @@ sites:
     last_known_mirror: nooo17.tv
     accept_antibot: true
     force_search_ahead: true
-    failed_since: 2026-12-14 07:58
-    failed_days: 0
-    potentially_dead: true
+    success_since: 2026-12-15 13:58
   sbxh:
     last_known_mirror: sbxh10.com
     accept_antibot: true
