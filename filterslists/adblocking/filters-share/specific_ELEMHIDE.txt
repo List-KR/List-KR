@@ -479,6 +479,7 @@ www.edaily.co.kr###edailywrap > #headers ~ div[style*="height: "]
 inven.co.kr##article > div[style].banner
 m.comic.naver.com##.band_banner
 chzzk.naver.com##a[class*="banner_link_"][target="_blank"] > img[class*="banner_image_"][src*="/Banner_"]
+chzzk.naver.com##:is(#home_banner, #live_end_banner, #vod_end_banner, #live_rs_banner, #vod_rs_banner)
 buly.kr##.modal > #pop_modal
 search.danawa.com##li[style][id^="ad"]
 quasarzone.com##div[id^="bidrich_"][style*=" "]
