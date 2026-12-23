@@ -45,10 +45,10 @@ sites:
     force_search_ahead: true
     success_since: 2026-09-23 21:31
   torrentqq:
-    last_known_mirror: torrentqq401.com
+    last_known_mirror: torrentqq406.com
     accept_antibot: true
     force_search_ahead: true
-    success_since: 2026-08-26 06:43
+    success_since: 2026-12-23 23:00
   wfwf:
     last_known_mirror: v14v.com
     accept_antibot: true
