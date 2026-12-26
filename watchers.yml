@@ -5,10 +5,10 @@ sites:
     force_search_ahead: true
     success_since: 2026-08-26 06:43
   cokcok:
-    last_known_mirror: cokcok24.com
+    last_known_mirror: cokcok25.com
     accept_antibot: true
     force_search_ahead: true
-    success_since: 2026-11-05 23:39
+    success_since: 2026-12-26 21:53
   cookmana:
     last_known_mirror: cookmana47.com
     accept_antibot: true
